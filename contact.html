@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="OPEY DEV HUB!"/>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    <title>My portfolio</title>
+</head>
+<body>
+    
+    
+    <!-- header -->
+    
+    <header class="header">
+        <a href="#"><img src="image.png" alt="logo"></a>
+        <div class="nav-menu" id="nav-menu">
+        <i class="bx bx-x" onclick="closeMenu()"></i>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        </div><i class="bx bx-menu" onclick="openMenu()"></i>
+    </header>
+    
+    
+    <!--     sub-header session.    -->    <section class="sub-header" id="sub-header">
+     <h1>LET'S <span>CONNECT</span></h1>
+     </section>
+          <!-- --contact--- -->
+         
+         <section class="map">
+  <iframe
+    src="https://maps.google.com/maps?q=University+of+Ilesa,+Osun+State,+Nigeria&output=embed"
+    width="100%"
+    height="400"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy">
+  </iframe>
+</section>
+         
+         
+        <section class="contact" id="contact">
+            <div class="contact-text">
+                
+  <div class="c-p">    <p><span><b><i>HAVE A  PROJECT IN MIND?</i></b></span><br> <br><p> I'd love to hear about it. Whether it's building a website from scratch, improving an existing one, or bringing a creative idea to life 
+      I'm here to help. Let's collaborate and create something amazing together.</p></div><br>
+       <div class="list">
+           <li><a href="https://api.whatsapp.com/send?phone=2348035775347">+2348035775347</a></li>
+           <li><a href="https://api.whatsapp.com/send?phone=2348165577719">+2348165577719</a></li>
+           <li><a href="opeydevhub@gmail.com">opeydevhub@gmail.com</a></li>
+           <li><a href="08165577719">Let's connect</a></li>
+       </div>  <br>
+       
+       <div class="icons">
+           <a href="#"><i class="bx bxl-facebook"></i></a>
+           <a href="#"><i class="bx bxl-instagram"></i></a>
+           <a href="#"><i class="bx bxl-whatsapp"></i></a>
+           <a href="#"><i class="bx bxl-tiktok"></i></a>
+       </div>
+            </div>
+            <div class="contact-form">
+                <form action ="">
+                    <input type="name" placeholder="Name e.g Opeyemi Salmon" style="height:3rem;"required>
+                    <input type="email" placeholder="Email e.g alfaarizy@gmail.com" style="height:3rem;"required>
+                    <input type="number" placeholder=" +233810000..." style="height:3rem;"required>
+                    <textarea cols="30" rows="8" placeholder="What's on Your Mind?" style="padding-top:1rem;"required></textarea>
+                        <input type="submit" value="Send messages" class="submit" style="height:3rem;">
+                    
+                </form>
+            </div>
+        </section>
+        <hr>
+         <!-- footer -->
+        
+        <footer class="footer" >
+        <div class="attribution">
+            <p>Design with <i class="bx bx-heart"></i> by  <b>. Opeyemi</b></p>
+        </div>    
+        <div class="move-up">
+            <a href="#sub-header"><I class="bx bx-up-arrow-alt"></i></a>
+        </div>
+        </footer>
+        
+        
+        
+        <!-- Js for tagging. menu-->
+        
+        <script>
+            var navmenu = document.getElementById("nav-menu");
+            
+            function openMenu() {
+               navmenu.style.right = "0";
+            
+            }
+            
+            function closeMenu() {
+                navmenu.style.right = "-200px";
+            }
+        </script>
+</body>
+</html>
